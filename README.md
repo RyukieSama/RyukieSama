@@ -3,13 +3,13 @@
 <p align="center">
   <a href="https://h.xinhuaxmt.com/vh512/share/12943754?docid=12943754&newstype=1001&d=135251f&time=1769756499981">
     <img src="./news.png" width="480" alt="《在一起》系列访谈：新华社专访《吾声 BeMyVoice》开发者"><br>
-    <strong>新华社专访</strong>
+    <strong>新华社专访《吾声 BeMyVoice》开发者</strong>
   </a>
 </p>
 
 ## 📖 精选文章
 
-## 🚗 老司机周报与 WWDC 翻译
+### 🚗 老司机周报与 WWDC 翻译
 
 - [WWDC22 · 10116｜初见 CKTool JS](https://xiaozhuanlan.com/topic/8235470691)
 - [WWDC22 · 10115 / 10119｜优化 Core Data 与 CloudKit 实现](https://xiaozhuanlan.com/topic/5821964073)
@@ -25,7 +25,6 @@
 
 - [基于 iCloud 构建用户体系](https://juejin.cn/post/6974054489326092302)
 - [用 iCloud 在客户端实现排行榜](https://juejin.cn/post/6989918320224895012)
-- [解析 iOS 15 隐私访问记录的工作原理](https://juejin.cn/post/7031110102417408014)
 
 ### iOS 逆向研究
 
