@@ -1,15 +1,19 @@
-# 👋 你好，我是 RyukieSama
-
-我是 iOS 独立开发者，业余写写前端，也喜欢吹口琴。
+# 👋 Hi
 
 <p align="center">
-  <a href="https://vod-xhpfm.xinhuaxmt.com/HVideo/47f29e7806504996b132539cc71544c8.mp4">
+  <a href="https://h.xinhuaxmt.com/vh512/share/12943754?docid=12943754&newstype=1001&d=135251f&time=1769756499981">
     <img src="./news.png" width="480" alt="《在一起》系列访谈：新华社专访《吾声 BeMyVoice》开发者"><br>
-    <strong>▶ 新华社专访</strong>
+    <strong>新华社专访</strong>
   </a>
 </p>
 
 ## 📖 精选文章
+
+## 🚗 老司机周报与 WWDC 翻译
+
+- [WWDC22 · 10116｜初见 CKTool JS](https://xiaozhuanlan.com/topic/8235470691)
+- [WWDC22 · 10115 / 10119｜优化 Core Data 与 CloudKit 实现](https://xiaozhuanlan.com/topic/5821964073)
+- [老司机 iOS 周报 #193｜ScreenShield](https://mp.weixin.qq.com/s/KrnH0Tc6PDA6sNuOC8qzNg) · 2022-02-28
 
 ### iOS 技术实践
 
@@ -27,12 +31,6 @@
 
 - [加密数据库可靠性研究与数据库密码清除](https://juejin.cn/post/6988385017969786887)
 - [「人人视频」部分功能破解](https://juejin.cn/post/6978852340203782158)
-
-## 🚗 老司机周报与 WWDC 翻译
-
-- [WWDC22 · 10116｜初见 CKTool JS](https://xiaozhuanlan.com/topic/8235470691)
-- [WWDC22 · 10115 / 10119｜优化 Core Data 与 CloudKit 实现](https://xiaozhuanlan.com/topic/5821964073)
-- [老司机 iOS 周报 #193｜ScreenShield](https://mp.weixin.qq.com/s/KrnH0Tc6PDA6sNuOC8qzNg) · 2022-02-28
 
 ## 💎 掘金专栏
 
