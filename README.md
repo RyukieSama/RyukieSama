@@ -1,5 +1,7 @@
 # 👋 Hi
 
+独立应用开发者。曾获 App Store、鸿蒙应用市场 编辑推荐。新华社、新周刊等媒体报道。
+
 <p align="center">
   <a href="https://h.xinhuaxmt.com/vh512/share/12943754?docid=12943754&newstype=1001&d=135251f&time=1769756499981">
     <img src="./news.png" width="480" alt="《在一起》系列访谈：新华社专访《吾声 BeMyVoice》开发者"><br>
